@@ -1,0 +1,8 @@
+{
+  "name": "نظام مراقبة الجودة وإدارة الأداء (QC Master System)",
+  "description": "النظام الرقابي والتقييمي الشامل لإدارة مراقبة الجودة ومتابعة أداء المشاريع والشركات المنفذة ورضا العملاء وإصدار تقارير الإدارة وتصدير الإكسل وPDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
